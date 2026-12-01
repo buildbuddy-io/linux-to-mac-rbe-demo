@@ -25,15 +25,15 @@ platform(
 xcode_version(
     name = "default_xcode_version",
     aliases = [
-        "26.5.0.17F42",
-        "17F42",
+        "27.2.0.27B52",
+        "27B52",
     ],
-    default_ios_sdk_version = "26.5",
-    default_macos_sdk_version = "26.5",
-    default_tvos_sdk_version = "26.5",
-    default_visionos_sdk_version = "26.5",
-    default_watchos_sdk_version = "26.5",
-    version = "26.5.0.17F42",
+    default_ios_sdk_version = "27.2",
+    default_macos_sdk_version = "27.2",
+    default_tvos_sdk_version = "27.2",
+    default_visionos_sdk_version = "27.2",
+    default_watchos_sdk_version = "27.2",
+    version = "27.2.0.27B52",
 )
 
 # This is referenced from .bazelrc
